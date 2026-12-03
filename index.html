@@ -62,10 +62,10 @@
         <div class="containerfluid">
             <div class="row">
 
-                <div class="col-md-2 mt-2 d-flex justify-content-center text-center">
+                <div class="col-md-2 col-12 mt-2 d-flex justify-content-center text-center">
 
-                    <div class="card p-3 shadow-sm ms-3"
-                        style="background-color: rgba(30, 144, 255, 0.4); width: 100%;">
+                    <div class="card p-1 shadow-sm ms-3"
+                        style="background-color: rgba(30, 144, 255, 0.4);">
                         <div class="card-body">
                             <h5 class="mb-3">Ordem de Prioridades</h5>
                             <div id="listaPrioridades" class="d-flex flex-column gap-2">
@@ -112,8 +112,70 @@
 
                 </div>
 
-                <div class="col-md-10 mt-2 d-flex justify-content-center">
-                    <h5>Tarefas, Anotações e Pendências</h5>
+                <div class="col-md-10 mt-2 col-12 d-flex justify-content-center">
+
+                    <div class="card p-3 shadow-sm me-3" style="width: 100%; background-color: #e4e7eb;">
+                        <h5 class="text-center mb-3">Tarefas, Anotações e Pendências</h5>
+
+                        <div class="input-group mb-2 w-50 mx-auto">
+                            <input type="text" id="novaPrioridade" class="form-control"
+                                placeholder="Novo registro">
+                            <button type="button" id="btnAdicionar" class="btn btn-success">Adicionar</button>
+                        </div>
+
+                        <div class="mx-auto mb-3">
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="">
+                                <label for="form-check-label">Prioridade Máxima</label>
+                            </div>
+
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="">
+                                <label for="form-check-label">Urgentes</label>
+                            </div>
+
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="">
+                                <label for="form-check-label">Aguardando assinatura</label>
+                            </div>
+
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="">
+                                <label for="form-check-label">Aguardando envio</label>
+                            </div>
+                        </div>
+
+                        <div class="row g-3">
+                            <div class="col-md-6 text-center">
+                                <div class="card p-3 shadow-sm" style="height: 350px;">
+                                    <h6>Prioridade Máxima</h6>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 text-center">
+                                <div class="card p-3 shadow-sm" style="height: 350px;">
+                                    <h6>Urgentes</h6>
+                                </div>
+
+                            </div>
+
+                            <div class="col-md-6 text-center">
+                                <div class="card p-3 shadow-sm" style="height: 350px;">
+                                    <h6>Aguardando assinatura</h6>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 text-center">
+                                <div class="card p-3 shadow-sm" style="height: 350px;">
+                                    <h6>Aguardando Envio</h6>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
                 </div>
 
             </div>
